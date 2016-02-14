@@ -12,7 +12,7 @@ And make solder bridge to the neighbor pin.<br>
 <img src="http://irieelectronics.de/wp-content/uploads/2016/02/audio-in-mod.jpg" width="50%" />
 
 
-
+<br><br><br>
 
 #### Vref Diode mod
 The LM4040 10V Ref diode is wrong labeled. Please install it like shown on the picture above: <br>
