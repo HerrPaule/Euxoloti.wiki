@@ -1,5 +1,5 @@
-### LED & BUTTON object
 4 inputs to trigger LEDs on/off.
+
 Axoloti pins:
 * GPIOC,0 = LED 1
 * GPIOC,2 = LED 2
@@ -7,6 +7,7 @@ Axoloti pins:
 * GPIOA,0 = LED 4
 
 4 outputs for one of the pushbutton.
+
 Axoloti pins:
 * GPIOC,1 = Button 1
 * GPIOC,3 = Button 2
