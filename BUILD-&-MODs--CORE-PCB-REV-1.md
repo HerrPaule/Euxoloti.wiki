@@ -48,15 +48,30 @@ If there isn't any short issues, you can turn the power on. Now you should measu
 everything fine and no smoke, turn off power and connect the ICs and the Axoloti core. Turn power on and you should measure:
 * TP6: 3,3V from Axoloti core VDDC
 * TP7: 3,3V from Axoloti core VDD
+<br>
+<img src="http://irieelectronics.de/wp-content/uploads/2016/02/status-LED.jpg" width="50%" />
+<br>
+Connect the Control PCB to the Core PCB and connect the "JP1-AU_FROM_AXO" to Axoloti's Audio Out pins behind the big audio out jacks. Turn Axoloti on and connect your Host pc/mac to the MicroUSB, start Axoloti App on your Host and start a connection. No errors should be appear at the Axoloti Console.
 
 
 #### Audio In calibration
 <br>
 <img src="http://irieelectronics.de/wp-content/uploads/2016/02/audio-in-calibration.jpg" />
 
-Before you connect any audio source to IN L/R jacks, turn the TR1 and TR2 all the way left to minimize the input volume. Then plugin a loud sound source (any OSC) to IN R. The jack IN R is normalized to IN L if nothing is plugin to IN L. 
+Before you connect any audio source to IN L/R jacks, turn the TR1 and TR2 all the way left to minimize the input volume. Then plugin a loud sound source (any OSC) to IN R. The jack IN R is normalized to IN L if nothing is plugged in to IN L. 
 
-Now load the audio-in.axp Axoloti Patch and run it with your Axoloti.
+Now load and runt the **[audio-calibration.axp](https://github.com/HerrPaule/Euxoloti/blob/master/Patch/audio-calibration.axp)** Patch live with your Axoloti.
+<br>
+<br>
+<img src="http://irieelectronics.de/wp-content/uploads/2016/02/audio-cali-patch.jpg" width="70%" />
+<br>
+<br>
+The two "disp/scope 128 b" shouldn't show any waveform. Now plugin your sound source and turn TR1 slowly right. By turning the Trimmer you will see a Waveform at "disp/scope 128 b". The audio signal shouldn't clip (red color at audio in vuLeft/-Right). <br>
+Repeat the process with TR2. The input is inverted by the op amp. 
+<br>
+<br>
+To calibrate the audio output, it's the best to use a Oscilloscope or use any computer audio scope. Then slowly turn the trimmer TR3 and TR4 left to attenuate the signal or right to amplify it. 
 
+Next step is, close Axoloti environment, and install the "gate" and "led-button" objects from Github for Axoloti 1.0.6. 
 
-##### more soon…
+Start Axoloti, open and run the **[2ADCs-gate-led-button.axp](https://github.com/HerrPaule/Euxoloti/blob/master/Patch/2ADCs-gate-led-button.axp)** Patch. The cv and pot object should show the values of the two ADCs (Pots and CV In). It's a bit chaotic at the moment. You can find the code for the SPI communication in the "script2" object, just click "edit" button. 
