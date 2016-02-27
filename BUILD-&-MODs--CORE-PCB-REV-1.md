@@ -35,7 +35,7 @@ The LM4040 10V Ref diode is wrong labeled. Please install it like shown on the p
 
 
 #### Before power the Euxoloti core the first time…
-
+<img src="http://irieelectronics.de/wp-content/uploads/2016/02/voltage-overview-euxo.jpg" /><br>
 …please don't install any ICs or Axoloti core and control pcb. Check each TP with a continuity tester if there isn't any shorts to GND.
 
 If there isn't any short issues, you can turn the power on. Now you should measure:
