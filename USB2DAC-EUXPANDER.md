@@ -8,8 +8,8 @@
 
 ##### Features
 * 2x 16bit DAC outputs (**[DAC8552](http://www.ti.com/lit/ds/symlink/dac8552.pdf)**). Out1 = 0-8V; Out2 = +/-5V
-* MIDI input 5pin din jacket
-* MIDI output 5pin din jacket
+* MIDI input 5pin din jack
+* MIDI output 5pin din jack
 * USB-B jack & USB-A jack to connect the Axoloti core with your host engine.
 
 [Schematic, eagle files…](https://github.com/HerrPaule/Euxoloti/tree/master/Hardware/euxpander%20beta/USB2DAC)
