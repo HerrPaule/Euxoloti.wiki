@@ -12,3 +12,4 @@
 ###### More
 * **[Forum](http://community.axoloti.com/t/euxoloti-for-axoloti-eurorack-module/)**
 * **[Axoloti](http://www.axoloti.com/)**
+* **[Irie Electronics](http://www.irieelectronics.de/)**
