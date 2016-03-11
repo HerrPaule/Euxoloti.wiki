@@ -1,4 +1,7 @@
-Here are some necessary explanations to get the **Euxoloti Core PCB Rev 1** running:
+Here are some necessary explanations to get the **Euxoloti Core PCB Rev 1** running. A better and detailed step-by-step instructions was written by **FMA from Axoloti Forum**. I recommend to use his instruction:
+**https://docs.google.com/document/d/1Rx9O_k-dUJQDzONVk0AzewmyFckbQyXHiNsPy8fmUj8/edit?usp=sharing**
+<br>
+<br>
 
 #### Audio In mod:
 The two audio input signal are routing to wrong inputs pins of Axoloti. To get it working, don't install any fe/-male Headers. <br> 
